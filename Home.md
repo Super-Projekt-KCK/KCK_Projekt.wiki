@@ -1,5 +1,4 @@
 # Inteligentna taksówka
-===========
 
 ## Język projektu:
 - HTML5
